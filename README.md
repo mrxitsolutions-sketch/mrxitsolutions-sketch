@@ -1,39 +1,54 @@
 <div align="center">
 
+<img src="https://mrxitsolutions-sketch.github.io/mrx-website/mrx-logo.webp" alt="MRX IT SOLUTIONS logo" width="210">
+
 # MRX IT SOLUTIONS
 
-**Python · Local AI · Web Applications · Creative Production**
+**Python · Local AI · Audiology Software · Creative Production**
 
-We build software, learning tools, and creative work from idea through working prototype.
+We build practical software and visual experiences, from early ideas to deployed applications.
 
-[Explore the portfolio](https://mrxitsolutions-sketch.github.io/mrx-website/) · [Interactive demos](https://mrxitsolutions-sketch.github.io/mrx-website/demos.html) · [Creative work](https://mrxitsolutions-sketch.github.io/mrx-website/creative-work.html)
+[Portfolio](https://mrxitsolutions-sketch.github.io/mrx-website/) · [Live AudSpeX](https://audspex.com/) · [Interactive demos](https://mrxitsolutions-sketch.github.io/mrx-website/demos.html) · [Creative work](https://mrxitsolutions-sketch.github.io/mrx-website/creative-work.html)
 
 </div>
 
-## Selected work
+## Featured work
 
-### [JARVIS X — Local Voice Assistant](https://github.com/mrxitsolutions-sketch/jarvis-x)
+### [AudSpeX · Hearing healthcare software](https://github.com/mrxitsolutions-sketch/audspex)
 
-A Windows voice prototype combining browser push-to-talk, local speech transcription, Ollama responses, and speech playback. The case study describes the working checkpoint and its limits.
+AudSpeX is a deployed audiology reporting platform for clinicians and patients. It supports PTA and tympanometry reporting, custom report design, publishing and patient access.
 
-### [AudSpeX — Hearing Healthcare Platform](https://github.com/mrxitsolutions-sketch/audspex)
+**Explore** · [Visit audspex.com](https://audspex.com/) · [Project details](https://github.com/mrxitsolutions-sketch/audspex)
 
-A case study of an audiology platform with patient and professional workspaces, reporting, education, and responsive interfaces. [Explore the sample interface](https://mrxitsolutions-sketch.github.io/mrx-website/audspex-preview.html).
+### [JARVIS X · Local voice assistant](https://github.com/mrxitsolutions-sketch/jarvis-x)
 
-### [MRX Website and Portfolio](https://github.com/mrxitsolutions-sketch/mrx-website)
+JARVIS X brings push-to-talk, local speech transcription, Ollama responses and Windows speech playback into a browser interface. Its repository documents the tested checkpoint and includes a small Python example of the conversation flow.
 
-Our portfolio brings together software, course materials, and creative work. It includes accessible browser demos, a product-film sample, and an interactive photo comparison.
+**Explore** · [Interface demo](https://mrxitsolutions-sketch.github.io/mrx-website/demos.html#voice) · [Python example](https://github.com/mrxitsolutions-sketch/jarvis-x/blob/main/voice_flow_demo.py)
 
-## Python and practical learning
+### [MRX · Software and creative portfolio](https://github.com/mrxitsolutions-sketch/mrx-website)
 
-[Python classes](https://github.com/mrxitsolutions-sketch/mrx-python-classes) cover foundations, functions, files, object-oriented programming, databases, Tkinter, and data practice. The [computer course](https://github.com/mrxitsolutions-sketch/mrx-computer-course) includes a structured teaching sequence and exercises.
+[![MRX studio product study](https://mrxitsolutions-sketch.github.io/mrx-website/film-2.webp)](https://mrxitsolutions-sketch.github.io/mrx-website/creative-work.html)
 
-Explore the [calculator](https://github.com/mrxitsolutions-sketch/calculator) for a small Python example, and our [English](https://github.com/mrxitsolutions-sketch/mrx-english-course), [mathematics](https://github.com/mrxitsolutions-sketch/mrx-mathematics-course), and [physics](https://github.com/mrxitsolutions-sketch/mrx-physics-course) repositories for teaching guides and practice.
+The portfolio brings our software, teaching materials and creative work together. Explore a product film, a photo comparison and the NED editing workflow.
 
-## Film and design
+**Explore** · [View creative work](https://mrxitsolutions-sketch.github.io/mrx-website/creative-work.html) · [Website source](https://github.com/mrxitsolutions-sketch/mrx-website)
 
-Our [creative portfolio](https://mrxitsolutions-sketch.github.io/mrx-website/creative-work.html) shows a product-film sample, photo grading, brand applications, and notes from the NED editing workflow. The [AudSpeX presentation film](https://github.com/mrxitsolutions-sketch/ceremony-film) has its own case study.
+## Python and classroom work
 
-## Tools we work with
+The [Python classes](https://github.com/mrxitsolutions-sketch/mrx-python-classes) cover foundations, functions, files, object-oriented programming, databases, Tkinter and data practice. The [computer course](https://github.com/mrxitsolutions-sketch/mrx-computer-course) adds a structured teaching sequence and exercises.
 
-Python, SQLite, JavaScript, HTML and CSS, local model tools, browser audio, video editing, photo editing, and motion graphics.
+| Project | What you can explore |
+| --- | --- |
+| [Question generator](https://github.com/mrxitsolutions-sketch/questions) | A Python sample that selects practice questions from an original bank |
+| [File and text utilities](https://github.com/mrxitsolutions-sketch/file-tools) | A small search demonstration using fictional documents |
+| [Result lookup](https://github.com/mrxitsolutions-sketch/result-checker) | A lookup example using invented results |
+| [Calculator](https://github.com/mrxitsolutions-sketch/calculator) | A Python arithmetic example and a [browser demo](https://mrxitsolutions-sketch.github.io/mrx-website/demos.html#calculator) |
+
+## Film, photo and motion
+
+The [creative portfolio](https://mrxitsolutions-sketch.github.io/mrx-website/creative-work.html) presents an MRX product-film sample, photo grading, brand applications and a written NED editing case study. The [AudSpeX presentation film](https://github.com/mrxitsolutions-sketch/ceremony-film) has its own project notes.
+
+## Tools
+
+Python · SQLite · JavaScript · HTML and CSS · Local model tools · Browser audio · Video editing · Photo editing · Motion graphics
